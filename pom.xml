@@ -19,7 +19,7 @@
         <java.version>15</java.version>
         <db.url>jdbc:postgresql://127.0.0.1:5432/products</db.url>
         <db.username>postgres</db.username>
-        <db.password>125478</db.password>
+        <db.password>password</db.password>
         <db.driver>org.postgresql.Driver</db.driver>
     </properties>
 
