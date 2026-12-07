@@ -1,6 +1,6 @@
 package ru.league.league.models;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.time.LocalDateTime;
 
 @Entity
